@@ -25,8 +25,8 @@ from pathlib import Path
 
 RECIPE = """Donut Duel: 1 kg High-Protein Flour Donuts — makes about 24.
 Ingredients: 1 kg high-protein flour, 10 g instant yeast, 100 g sugar, 2 eggs (about 100 g), 450 ml warm milk, 70 g soft butter, 19 g salt.
-Method: 1. Mix flour, yeast, sugar and salt. Beat in eggs and warm milk (35 C), then knead 10 min until smooth. Rest 15 min so the strong flour hydrates, then knead in butter until the dough is elastic and passes the windowpane test, about 8 min. 2. Cover and prove 75 min at 25 C until doubled. 3. Roll to 1 cm thick, cut rings, and prove 25 min. 4. Fry in oil at 175 C, 75 s per side, until golden; drain on paper.
-Toppings: (a) Vanilla glaze: 150 g icing sugar, 3 tbsp milk, 1 tsp vanilla. (b) Cinnamon sugar: 100 g sugar, 2 tsp cinnamon, rolled while warm.
+Method: 1. Mix flour, yeast, sugar and salt. Beat in eggs and warm milk (35 C), then knead 10 min until smooth. Rest 15 min so the strong flour hydrates, then knead in butter until the dough is elastic and stretches thin without tearing, about 8 min. 2. Cover and prove 75 min at 25 C until doubled. 3. Roll to 1 cm thick, cut 10 cm rings, and prove 25 min at 25 C. 4. Fry in 5 cm of oil at 175 C, 75 s per side, until golden; drain on paper.
+Toppings: (a) Vanilla glaze: 150 g icing sugar, 3 tbsp milk, 1 tsp vanilla, stirred smooth. (b) Cinnamon sugar: 100 g sugar, 2 tsp cinnamon, rolled while warm.
 Tips: (1) Keep oil at 175 C; too cool and donuts soak up grease. (2) Prove fully until doubled or they stay dense. (3) Cool 5 min before glazing so the glaze sets and the crumb stays soft."""
 MAX_CHARS = 1000  # the gate's cap for entry.txt
 
