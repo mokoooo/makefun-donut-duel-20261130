@@ -42,6 +42,9 @@ def main() -> int:
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "entry.txt").write_text(RECIPE, encoding="utf-8")
+    # Grader reads outputs as a different user than the entry process:
+    # make the file world-readable (same fix as the news-image mkstemp case).
+    os.chmod(out_dir / "entry.txt", 0o644)
     return 0
 
 
